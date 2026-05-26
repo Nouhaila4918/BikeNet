@@ -54,7 +54,52 @@ import androidx.core.content.ContextCompat
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import kotlinx.coroutines.launch
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import com.google.android.gms.maps.CameraUpdateFactory
+import com.google.android.gms.maps.model.CameraPosition
+import com.google.android.gms.maps.model.LatLng
+import com.google.maps.android.compose.GoogleMap
+import com.google.maps.android.compose.Marker
+import com.google.maps.android.compose.MarkerState
+import com.google.maps.android.compose.rememberCameraPositionState
 
+@Composable
+fun BikeNetMap(latitude: Double, longitude: Double, title: String, message: String) {
+    // Die aktuelle Position, die vom ESP32 empfangen wurde
+    val currentPosition = LatLng(latitude, longitude)
+    
+    // Speicherzustand für die Kameraposition der Karte
+    val cameraPositionState = rememberCameraPositionState {
+        position = CameraPosition.fromLatLngZoom(currentPosition, 15f)
+    }
+
+    // Dieser Effekt sorgt dafür, dass die Karte bei neuen Koordinaten automatisch dorthin scrollt
+    LaunchedEffect(currentPosition) {
+        cameraPositionState.animate(
+            CameraUpdateFactory.newLatLngZoom(currentPosition, 15f)
+        )
+    }
+
+    // Die eigentliche Karten-Komponente
+    GoogleMap(
+        modifier = Modifier
+            .fillMaxWidth()
+            .height(300.dp), // Höhe der Karte im UI
+        cameraPositionState = cameraPositionState
+    ) {
+        // Platziert einen Marker auf der Karte
+        Marker(
+            state = MarkerState(position = currentPosition),
+            title = title,
+            snippet = message
+        )
+    }
+}
 // Primary Color Tokens for BikeNET Neon Velo Theme (High Density Material 3 Theme)
 val VeloBackground = Color(0xFFFEF7FF)  // Light background
 val VeloSurface = Color(0xFFF3EDF7)     // Soft violet-gray container surface (e.g., Device info card)

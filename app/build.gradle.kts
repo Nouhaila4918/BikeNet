@@ -119,3 +119,12 @@ dependencies {
   "ksp"(libs.androidx.room.compiler)
   "ksp"(libs.moshi.kotlin.codegen)
 }
+dependencies {
+    // ... bestehende Abhängigkeiten
+
+    // Google Maps für Jetpack Compose
+    implementation("com.google.maps.android:maps-compose:4.3.3")
+    
+    // Google Play Services für Maps
+    implementation("com.google.android.gms:play-services-maps:19.0.0")
+}

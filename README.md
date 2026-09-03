@@ -15,4 +15,4 @@ Quellcode und Konfigurationsdateien zur Bachelorarbeit:
 - `ESP32-C3/main.c` – ESP32-C3-Firmware
 - `ESP32-C3/CMakeLists.txt` – ESP-IDF-Konfiguration
 
-Der ESP32-C3 ist über USB-OTG mit dem Android-Smartphone verbunden.
+Der ESP32-C3 ist im finalen BikeNET-Aufbau über USB-OTG direkt mit dem Android-Smartphone verbunden.

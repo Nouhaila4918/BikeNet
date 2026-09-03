@@ -12,7 +12,7 @@ Quellcode und Konfigurationsdateien zur Bachelorarbeit:
 - `dangers.json` – persistente Gefahrencluster
 - `buildozer.spec` – Android-Build-Konfiguration
 - `extra_manifest.xml` – USB-Host-Konfiguration
-- `main.c` – ESP32-C3-Firmware
-- `CMakeLists.txt` – ESP-IDF-Konfiguration
+- `ESP32-C3/main.c` – ESP32-C3-Firmware
+- `ESP32-C3/CMakeLists.txt` – ESP-IDF-Konfiguration
 
 Der ESP32-C3 ist über USB-OTG mit dem Android-Smartphone verbunden.

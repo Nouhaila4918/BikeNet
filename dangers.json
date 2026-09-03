@@ -1,0 +1,1421 @@
+[
+  {
+    "cluster_id": 1,
+    "type": "pothole",
+    "type_name": "Schlagloch",
+    "message": "Schlagloch im Bereich FH Dortmund",
+    "lat": 51.4912,
+    "lon": 7.424,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2719762,
+    "last_timestamp": 1787748042.2719767,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 2,
+    "type": "critical_overtaking",
+    "type_name": "Überholen",
+    "message": "Kritischer Überholbereich nahe FH Dortmund",
+    "lat": 51.49095,
+    "lon": 7.42644,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2722478,
+    "last_timestamp": 1787748042.2722485,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 3,
+    "type": "loose_gravel",
+    "type_name": "Rutschgefahr",
+    "message": "Rollsplitt / Rutschgefahr nahe Universität",
+    "lat": 51.4933,
+    "lon": 7.4262,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.27237,
+    "last_timestamp": 1787748042.2723706,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 4,
+    "type": "hard_braking",
+    "type_name": "Bremsung",
+    "message": "Mehrere starke Bremsvorgänge im Bereich TU Dortmund",
+    "lat": 51.4927,
+    "lon": 7.4146,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2725601,
+    "last_timestamp": 1787748042.2725608,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 5,
+    "type": "construction",
+    "type_name": "Baustelle",
+    "message": "Baustelle / Engstelle bei der TU Dortmund",
+    "lat": 51.4917,
+    "lon": 7.4181,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2728367,
+    "last_timestamp": 1787748042.2728374,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 6,
+    "type": "pothole",
+    "type_name": "Schlagloch",
+    "message": "Schlagloch in Dorstfeld",
+    "lat": 51.511,
+    "lon": 7.4239,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2732277,
+    "last_timestamp": 1787748042.2732286,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 7,
+    "type": "dooring_zone",
+    "type_name": "Autotür",
+    "message": "Dooring-Gefahr durch parkende Autos in Dorstfeld",
+    "lat": 51.5088,
+    "lon": 7.4315,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2734685,
+    "last_timestamp": 1787748042.273469,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 8,
+    "type": "critical_overtaking",
+    "type_name": "Überholen",
+    "message": "Enger Überholbereich im Unionviertel",
+    "lat": 51.5126,
+    "lon": 7.4455,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2736611,
+    "last_timestamp": 1787748042.2736616,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 9,
+    "type": "tram_tracks",
+    "type_name": "Schienen",
+    "message": "Gefährliche Schienenkante im Unionviertel",
+    "lat": 51.5112,
+    "lon": 7.4488,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2738044,
+    "last_timestamp": 1787748042.2738051,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 10,
+    "type": "hard_braking",
+    "type_name": "Bremsung",
+    "message": "Starke Bremsvorgänge im Kreuzviertel",
+    "lat": 51.5008,
+    "lon": 7.4515,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2739475,
+    "last_timestamp": 1787748042.273948,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 11,
+    "type": "dooring_zone",
+    "type_name": "Autotür",
+    "message": "Dooring-Gefahr im Kreuzviertel",
+    "lat": 51.5024,
+    "lon": 7.4552,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2751503,
+    "last_timestamp": 1787748042.2751513,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 12,
+    "type": "pothole",
+    "type_name": "Schlagloch",
+    "message": "Schlagloch nahe Sonnenstraße",
+    "lat": 51.5065,
+    "lon": 7.4523,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.276224,
+    "last_timestamp": 1787748042.276225,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 13,
+    "type": "construction",
+    "type_name": "Baustelle",
+    "message": "Baustelle / Engstelle nahe Klinikum Dortmund",
+    "lat": 51.5051,
+    "lon": 7.4581,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2768269,
+    "last_timestamp": 1787748042.2768276,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 14,
+    "type": "critical_overtaking",
+    "type_name": "Überholen",
+    "message": "Kritischer Überholbereich Richtung Innenstadt",
+    "lat": 51.5115,
+    "lon": 7.46,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2773654,
+    "last_timestamp": 1787748042.2773669,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 15,
+    "type": "pothole",
+    "type_name": "Schlagloch",
+    "message": "Schlagloch nahe Kampstraße",
+    "lat": 51.514,
+    "lon": 7.4621,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2778835,
+    "last_timestamp": 1787748042.2778845,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 16,
+    "type": "tram_tracks",
+    "type_name": "Schienen",
+    "message": "Gefährliche Schienenkante an der Kampstraße",
+    "lat": 51.5143,
+    "lon": 7.4641,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.278228,
+    "last_timestamp": 1787748042.2782288,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 17,
+    "type": "critical_overtaking",
+    "type_name": "Überholen",
+    "message": "Enger Überholbereich nahe Alter Markt",
+    "lat": 51.5133,
+    "lon": 7.4666,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.278547,
+    "last_timestamp": 1787748042.2785478,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 18,
+    "type": "hard_braking",
+    "type_name": "Bremsung",
+    "message": "Mehrere Bremsvorgänge nahe Reinoldikirche",
+    "lat": 51.5144,
+    "lon": 7.4667,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.278865,
+    "last_timestamp": 1787748042.2788663,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 19,
+    "type": "construction",
+    "type_name": "Baustelle",
+    "message": "Baustelle im Bereich Hauptbahnhof",
+    "lat": 51.5179,
+    "lon": 7.4593,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2791946,
+    "last_timestamp": 1787748042.2791953,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 20,
+    "type": "critical_overtaking",
+    "type_name": "Überholen",
+    "message": "Enger Überholbereich Richtung Hauptbahnhof",
+    "lat": 51.516,
+    "lon": 7.4578,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.279443,
+    "last_timestamp": 1787748042.2794437,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 21,
+    "type": "pothole",
+    "type_name": "Schlagloch",
+    "message": "Schlagloch nahe Dortmunder U",
+    "lat": 51.5139,
+    "lon": 7.4526,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2799418,
+    "last_timestamp": 1787748042.279943,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 22,
+    "type": "loose_gravel",
+    "type_name": "Rutschgefahr",
+    "message": "Rollsplitt nahe Stadtgarten",
+    "lat": 51.5102,
+    "lon": 7.4636,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2802532,
+    "last_timestamp": 1787748042.2802536,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 23,
+    "type": "critical_overtaking",
+    "type_name": "Überholen",
+    "message": "Kritischer Überholbereich in der Nordstadt",
+    "lat": 51.5281,
+    "lon": 7.463,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2805316,
+    "last_timestamp": 1787748042.2805328,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 24,
+    "type": "pothole",
+    "type_name": "Schlagloch",
+    "message": "Schlagloch in der Nordstadt",
+    "lat": 51.5312,
+    "lon": 7.4659,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2808795,
+    "last_timestamp": 1787748042.2808805,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 25,
+    "type": "dooring_zone",
+    "type_name": "Autotür",
+    "message": "Dooring-Gefahr durch parkende Autos in der Nordstadt",
+    "lat": 51.5268,
+    "lon": 7.4594,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2810938,
+    "last_timestamp": 1787748042.2810946,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 26,
+    "type": "construction",
+    "type_name": "Baustelle",
+    "message": "Baustelle im Hafenbereich",
+    "lat": 51.5305,
+    "lon": 7.4438,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.281389,
+    "last_timestamp": 1787748042.2813897,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 27,
+    "type": "hard_braking",
+    "type_name": "Bremsung",
+    "message": "Mehrere starke Bremsvorgänge am Hafen",
+    "lat": 51.5332,
+    "lon": 7.4395,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2815988,
+    "last_timestamp": 1787748042.2815993,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 28,
+    "type": "critical_overtaking",
+    "type_name": "Überholen",
+    "message": "Kritischer Überholbereich am Borsigplatz",
+    "lat": 51.5261,
+    "lon": 7.4826,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2818186,
+    "last_timestamp": 1787748042.281819,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 29,
+    "type": "pothole",
+    "type_name": "Schlagloch",
+    "message": "Schlagloch nahe Borsigplatz",
+    "lat": 51.5248,
+    "lon": 7.4802,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2821596,
+    "last_timestamp": 1787748042.2821603,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 30,
+    "type": "loose_gravel",
+    "type_name": "Rutschgefahr",
+    "message": "Rutschgefahr nahe Westfalenpark",
+    "lat": 51.4965,
+    "lon": 7.4769,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.28245,
+    "last_timestamp": 1787748042.2824507,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 31,
+    "type": "hard_braking",
+    "type_name": "Bremsung",
+    "message": "Starke Bremsvorgänge nahe Westfalenhallen",
+    "lat": 51.4968,
+    "lon": 7.4553,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.282681,
+    "last_timestamp": 1787748042.2826822,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 32,
+    "type": "critical_overtaking",
+    "type_name": "Überholen",
+    "message": "Enger Überholbereich nahe Signal Iduna Park",
+    "lat": 51.4926,
+    "lon": 7.4519,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2829928,
+    "last_timestamp": 1787748042.2829936,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 33,
+    "type": "tram_tracks",
+    "type_name": "Schienen",
+    "message": "Gefährliche Schienenkante in Hörde",
+    "lat": 51.4893,
+    "lon": 7.5002,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2832224,
+    "last_timestamp": 1787748042.2832232,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 34,
+    "type": "pothole",
+    "type_name": "Schlagloch",
+    "message": "Schlagloch in Hörde",
+    "lat": 51.4878,
+    "lon": 7.4975,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2834024,
+    "last_timestamp": 1787748042.2834027,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 35,
+    "type": "loose_gravel",
+    "type_name": "Rutschgefahr",
+    "message": "Rollsplitt am Phoenix See",
+    "lat": 51.4908,
+    "lon": 7.5125,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2836041,
+    "last_timestamp": 1787748042.2836046,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 36,
+    "type": "critical_overtaking",
+    "type_name": "Überholen",
+    "message": "Kritischer Überholbereich am Phoenix See",
+    "lat": 51.493,
+    "lon": 7.5099,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2837737,
+    "last_timestamp": 1787748042.2837744,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 37,
+    "type": "construction",
+    "type_name": "Baustelle",
+    "message": "Baustelle im Bereich Phoenix West",
+    "lat": 51.488,
+    "lon": 7.4853,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.283877,
+    "last_timestamp": 1787748042.2838774,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 38,
+    "type": "dooring_zone",
+    "type_name": "Autotür",
+    "message": "Dooring-Gefahr in Hombruch",
+    "lat": 51.4778,
+    "lon": 7.4381,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2840152,
+    "last_timestamp": 1787748042.2840157,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 39,
+    "type": "hard_braking",
+    "type_name": "Bremsung",
+    "message": "Mehrere Bremsvorgänge in Hombruch",
+    "lat": 51.4803,
+    "lon": 7.4412,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2841449,
+    "last_timestamp": 1787748042.284145,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 40,
+    "type": "pothole",
+    "type_name": "Schlagloch",
+    "message": "Schlagloch in Barop",
+    "lat": 51.4799,
+    "lon": 7.4184,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2842867,
+    "last_timestamp": 1787748042.2842875,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 41,
+    "type": "critical_overtaking",
+    "type_name": "Überholen",
+    "message": "Enger Überholbereich in Aplerbeck",
+    "lat": 51.4898,
+    "lon": 7.5545,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2844152,
+    "last_timestamp": 1787748042.2844157,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 42,
+    "type": "pothole",
+    "type_name": "Schlagloch",
+    "message": "Schlagloch in Aplerbeck",
+    "lat": 51.4915,
+    "lon": 7.5572,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2846122,
+    "last_timestamp": 1787748042.284613,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 43,
+    "type": "construction",
+    "type_name": "Baustelle",
+    "message": "Baustelle in Brackel",
+    "lat": 51.5186,
+    "lon": 7.5484,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2849221,
+    "last_timestamp": 1787748042.2849228,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 44,
+    "type": "hard_braking",
+    "type_name": "Bremsung",
+    "message": "Starke Bremsvorgänge in Brackel",
+    "lat": 51.5208,
+    "lon": 7.5451,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2852237,
+    "last_timestamp": 1787748042.2852242,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 45,
+    "type": "pothole",
+    "type_name": "Schlagloch",
+    "message": "Schlagloch in Asseln",
+    "lat": 51.5285,
+    "lon": 7.5912,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2854943,
+    "last_timestamp": 1787748042.2854948,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 46,
+    "type": "critical_overtaking",
+    "type_name": "Überholen",
+    "message": "Kritischer Überholbereich in Wickede",
+    "lat": 51.5352,
+    "lon": 7.6233,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2857378,
+    "last_timestamp": 1787748042.2857387,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 47,
+    "type": "black_ice",
+    "type_name": "Glätte",
+    "message": "Glättegefahr in Scharnhorst",
+    "lat": 51.5501,
+    "lon": 7.5228,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.286038,
+    "last_timestamp": 1787748042.2860389,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 48,
+    "type": "construction",
+    "type_name": "Baustelle",
+    "message": "Baustelle in Scharnhorst",
+    "lat": 51.5524,
+    "lon": 7.5193,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2863297,
+    "last_timestamp": 1787748042.286331,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 49,
+    "type": "hard_braking",
+    "type_name": "Bremsung",
+    "message": "Mehrere starke Bremsvorgänge in Eving",
+    "lat": 51.5545,
+    "lon": 7.4624,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2866068,
+    "last_timestamp": 1787748042.2866137,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 50,
+    "type": "pothole",
+    "type_name": "Schlagloch",
+    "message": "Schlagloch in Eving",
+    "lat": 51.5571,
+    "lon": 7.4592,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.286801,
+    "last_timestamp": 1787748042.2868016,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 51,
+    "type": "construction",
+    "type_name": "Baustelle",
+    "message": "Baustelle in Mengede",
+    "lat": 51.5705,
+    "lon": 7.3746,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.2869253,
+    "last_timestamp": 1787748042.2869258,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 52,
+    "type": "critical_overtaking",
+    "type_name": "Überholen",
+    "message": "Enger Überholbereich in Mengede",
+    "lat": 51.5684,
+    "lon": 7.3782,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.287136,
+    "last_timestamp": 1787748042.287137,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 53,
+    "type": "loose_gravel",
+    "type_name": "Rutschgefahr",
+    "message": "Rollsplitt in Lütgendortmund",
+    "lat": 51.5002,
+    "lon": 7.3385,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.287422,
+    "last_timestamp": 1787748042.2874227,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 54,
+    "type": "pothole",
+    "type_name": "Schlagloch",
+    "message": "Schlagloch in Lütgendortmund",
+    "lat": 51.5026,
+    "lon": 7.3421,
+    "count": 3,
+    "detections": 3,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:40:42",
+    "last_seen": "14:40:42",
+    "first_timestamp": 1787748042.287751,
+    "last_timestamp": 1787748042.2877517,
+    "confirmed_at": "14:40:42",
+    "sources": [
+      "Smart-City-Gedächtnis"
+    ],
+    "reporters": [
+      "bike_sim_01",
+      "bike_sim_02",
+      "bike_sim_03"
+    ]
+  },
+  {
+    "cluster_id": 55,
+    "type": "pothole",
+    "type_name": "Schlagloch",
+    "message": "Technische Einzelmeldung an aktueller Fahrradposition.",
+    "lat": 51.48939592424847,
+    "lon": 7.420585369288716,
+    "count": 1,
+    "detections": 1,
+    "confirmed": false,
+    "status": "unbestätigt",
+    "first_seen": "14:42:36",
+    "last_seen": "14:42:36",
+    "first_timestamp": 1787748156.667045,
+    "last_timestamp": 1787748156.6670554,
+    "confirmed_at": "",
+    "sources": [
+      "server_dashboard"
+    ],
+    "reporters": [
+      "bike_6b735b0f"
+    ]
+  },
+  {
+    "cluster_id": 56,
+    "type": "pothole",
+    "type_name": "Schlagloch",
+    "message": "Schlagloch erkannt",
+    "lat": 51.49014407850225,
+    "lon": 7.422382358227152,
+    "count": 1,
+    "detections": 1,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:46:32",
+    "last_seen": "14:46:32",
+    "first_timestamp": 1787748392.564288,
+    "last_timestamp": 1787748392.5643058,
+    "confirmed_at": "14:46:32",
+    "sources": [
+      "esp32_usb"
+    ],
+    "reporters": [
+      "bike_6b735b0f"
+    ]
+  },
+  {
+    "cluster_id": 57,
+    "type": "critical_overtaking",
+    "type_name": "Überholen",
+    "message": "Kritisches Ueberholen",
+    "lat": 51.48812375252585,
+    "lon": 7.422200555551769,
+    "count": 1,
+    "detections": 1,
+    "confirmed": true,
+    "status": "bestätigt",
+    "first_seen": "14:47:48",
+    "last_seen": "14:47:48",
+    "first_timestamp": 1787748468.2241669,
+    "last_timestamp": 1787748468.2242007,
+    "confirmed_at": "14:47:48",
+    "sources": [
+      "esp32_usb"
+    ],
+    "reporters": [
+      "bike_6b735b0f"
+    ]
+  }
+]
